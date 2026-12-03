@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-l="ar" data-slug="salon-booking-demo" data-title-ar="لمسة | حجز مواعيد صالون" data-title-en="Lamsa | Salon booking">
+<head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>لمسة | حجز مواعيد صالون</title>
+<meta name="description" content="حجز مواعيد بالعربية والإنجليزية | Bilingual appointment booking">
+<meta name="theme-color" content="#fbf5f3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;min-height:100vh}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+html[data-l=en] [lang=ar],html[data-l=ar] [lang=en]{display:none!important}
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:20px}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+:root{--bg:#fbf5f3;--card:#fff;--ink:#2d1f27;--mut:#85727c;--line:#eadcdc;--ac:#8c3b5e;--acl:#f6e3ea;--ok:#2f7d5b}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 'IBM Plex Sans Arabic','Plus Jakarta Sans',sans-serif}
+html[data-l=en] body{font-family:'Plus Jakarta Sans','IBM Plex Sans Arabic',sans-serif}
+header{background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
+.logo i{width:34px;height:34px;border-radius:50%;background:var(--ac);display:grid;place-items:center}.logo svg{width:18px;height:18px;color:#fff}
+.lt{height:38px;padding-inline:14px;border:1px solid var(--line);border-radius:10px;font-weight:600;font-size:13px;background:var(--card)}
+.hero{padding-block:32px 8px}
+.hero h1{font-size:clamp(30px,8.4vw,48px);line-height:1.2;font-weight:700;letter-spacing:-.01em;max-width:16ch}
+.hero p{color:var(--mut);margin-top:12px;max-width:46ch}
+.meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:13.5px;color:var(--mut)}.meta b{color:var(--ink)}
+.steps{display:flex;gap:6px;margin-block:26px 18px}
+.steps div{flex:1;height:5px;border-radius:9px;background:var(--line)}.steps div.on{background:var(--ac)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
+@media(min-width:860px){.lay{display:grid;grid-template-columns:1fr 340px;gap:24px;align-items:start}}
+h2{font-size:19px;font-weight:700;margin-bottom:4px}.sub{color:var(--mut);font-size:14px;margin-bottom:14px}
+.svc{display:grid;gap:10px}
+.sv{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;text-align:start;padding:14px 16px;border:1.5px solid var(--line);border-radius:16px;background:var(--card);width:100%}
+.sv.on{border-color:var(--ac);background:var(--acl)}
+.sv b{font-weight:600;font-size:15.5px}.sv span.d{grid-column:1;color:var(--mut);font-size:13px}.sv .p{grid-column:2;grid-row:1/3;font-weight:700;color:var(--ac);white-space:nowrap}
+.days{display:flex;gap:8px;overflow-x:auto;padding-block:4px 10px;scrollbar-width:none}.days::-webkit-scrollbar{display:none}
+.dy{flex:none;width:62px;height:76px;border:1.5px solid var(--line);border-radius:16px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.dy small{font-size:12px;color:var(--mut)}.dy b{font-size:20px;line-height:1}.dy.on{background:var(--ac);border-color:var(--ac);color:#fff}.dy.on small{color:#f3d6e1}
+.dy.off{opacity:.4;pointer-events:none}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+@media(min-width:520px){.slots{grid-template-columns:repeat(4,1fr)}}
+.sl{height:44px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);font-weight:600;font-size:14px}
+.sl.on{background:var(--ac);border-color:var(--ac);color:#fff}.sl.x{opacity:.35;text-decoration:line-through;pointer-events:none}
+.fld{display:grid;gap:6px;margin-bottom:12px}.fld label{font-size:13px;font-weight:600;color:var(--mut)}
+.fld input{height:50px;border:1.5px solid var(--line);border-radius:14px;padding-inline:14px;background:var(--card);outline:0}.fld input:focus{border-color:var(--ac)}
+.btn{width:100%;height:54px;border-radius:16px;background:var(--ac);color:#fff;font-weight:700;font-size:16px;margin-top:14px}
+.btn[disabled]{background:var(--line);color:var(--mut);cursor:not-allowed}
+.back{margin-top:10px;width:100%;height:44px;color:var(--mut);font-weight:600}
+.sum{position:sticky;top:16px}.sum h2{margin-bottom:12px}
+.ln{display:flex;justify-content:space-between;gap:12px;padding-block:10px;border-bottom:1px dashed var(--line);font-size:14.5px}.ln span:first-child{color:var(--mut)}.ln b{text-align:end}
+.ln.t{border:0;font-size:17px;padding-top:14px}.ln.t span:first-child{color:var(--ink);font-weight:700}
+.done{text-align:center;padding:14px 0}
+.done i{width:64px;height:64px;border-radius:50%;background:#e1f1e9;color:var(--ok);display:grid;place-items:center;margin:0 auto 14px}.done svg{width:30px;height:30px}
+.ps{display:none}.ps.on{display:block}
+footer{padding-block:36px 28px;text-align:center;color:var(--mut);font-size:13px}
+.lay>*{min-width:0}.sumw{margin-top:16px}@media(min-width:860px){.sumw{margin-top:0}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap bar"><div class="logo"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 4 6 5 6 10a6 6 0 0 1-12 0c0-5 4-6 6-10z"/></svg></i><span><span lang="ar">لمسة</span><span lang="en">Lamsa</span></span></div><button class="lt" type="button"><span lang="ar">EN</span><span lang="en">عربي</span></button></div></header>
+<main class="wrap">
+<section class="hero"><h1><span lang="ar">احجزي موعدك في دقيقة</span><span lang="en">Book your visit in a minute</span></h1><p><span lang="ar">اختاري الخدمة واليوم والوقت، وإحنا نأكد معاكي. من غير مكالمات.</span><span lang="en">Pick a service, a day and a time. We confirm with you. No phone calls.</span></p><div class="meta"><span><span lang="ar"><b>٩ ص – ٩ م</b> كل يوم ما عدا الجمعة</span><span lang="en"><b>9 am – 9 pm</b> daily except Friday</span></span><span><span lang="ar">الإسكندرية، سموحة</span><span lang="en">Smouha, Alexandria</span></span></div></section>
+<div class="steps" id="st"><div></div><div></div><div></div></div>
+<div class="lay"><div class="card" id="flow">
+<div class="ps" id="p1"><h2><span lang="ar">١. اختاري الخدمة</span><span lang="en">1. Choose a service</span></h2><p class="sub"><span lang="ar">الأسعار بالجنيه المصري</span><span lang="en">Prices in EGP</span></p><div class="svc" id="sv"></div><button class="btn" id="n1" type="button" disabled><span lang="ar">التالي</span><span lang="en">Next</span></button></div>
+<div class="ps" id="p2"><h2><span lang="ar">٢. اليوم والوقت</span><span lang="en">2. Day and time</span></h2><p class="sub"><span lang="ar">المواعيد المتاحة للأسبوع الجاي</span><span lang="en">Available slots this week</span></p><div class="days" id="dys"></div><div class="slots" id="sls"></div><button class="btn" id="n2" type="button" disabled><span lang="ar">التالي</span><span lang="en">Next</span></button><button class="back" data-b="1" type="button"><span lang="ar">رجوع</span><span lang="en">Back</span></button></div>
+<div class="ps" id="p3"><h2><span lang="ar">٣. بياناتك</span><span lang="en">3. Your details</span></h2><p class="sub"><span lang="ar">هنتواصل معاكي على الرقم ده للتأكيد</span><span lang="en">We will contact you on this number to confirm</span></p><div class="fld"><label for="nm"><span lang="ar">الاسم</span><span lang="en">Name</span></label><input id="nm" autocomplete="off"></div><div class="fld"><label for="ph"><span lang="ar">الموبايل</span><span lang="en">Mobile</span></label><input id="ph" inputmode="tel" autocomplete="off" placeholder="01X XXXX XXXX"></div><button class="btn" id="n3" type="button" disabled><span lang="ar">تأكيد الحجز</span><span lang="en">Confirm booking</span></button><button class="back" data-b="2" type="button"><span lang="ar">رجوع</span><span lang="en">Back</span></button></div>
+<div class="ps" id="p4"><div class="done"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></i><h2><span lang="ar">تم استلام حجزك</span><span lang="en">Booking received</span></h2><p class="sub"><span lang="ar">هذا عرض تجريبي ولا يتم إرسال أي بيانات.</span><span lang="en">This is a demo. No data is sent anywhere.</span></p></div><button class="btn" id="again" type="button"><span lang="ar">حجز جديد</span><span lang="en">New booking</span></button></div>
+</div><aside class="sumw"><div class="card sum"><h2><span lang="ar">ملخص الحجز</span><span lang="en">Booking summary</span></h2><div id="sm"></div></div></aside></div>
+</main>
+<footer><span lang="ar">صالون تجريبي · لا يتم إرسال أي بيانات</span><span lang="en">Demo salon · no data is sent</span></footer>
+
+<script>(function(){var h=document.documentElement,K='lang-'+h.dataset.slug;
+function set(l,save){h.dataset.l=l;h.lang=l;h.dir=l=='ar'?'rtl':'ltr';if(save){try{localStorage.setItem(K,l)}catch(e){}}
+document.title=h.getAttribute('data-title-'+l)||document.title;
+document.querySelectorAll('[data-ph-ar]').forEach(function(e){e.placeholder=e.getAttribute('data-ph-'+l)});
+document.querySelectorAll('option[data-ar]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+document.dispatchEvent(new CustomEvent('langchange',{detail:l}))}
+var s=null;try{s=localStorage.getItem(K)}catch(e){}
+var q=location.hash.replace('#','');var l0=(q=='en'||q=='ar')?q:(s||((navigator.language||'ar').slice(0,2)=='ar'?'ar':'en'));
+window.__setLang=set;set(l0,false);
+document.querySelectorAll('.lt').forEach(function(b){b.addEventListener('click',function(){set(h.dataset.l=='ar'?'en':'ar',true)})})})();
+window.T=function(o){return '<span lang="ar">'+o[0]+'</span><span lang="en">'+o[1]+'</span>'};
+
+var S=[{"n": ["قصّة وتشكيل", "Cut & style"], "d": ["٤٥ دقيقة", "45 min"], "p": 250}, {"n": ["صبغة كاملة", "Full colour"], "d": ["٢ ساعة", "2 hours"], "p": 800}, {"n": ["تنظيف بشرة", "Facial cleanse"], "d": ["٦٠ دقيقة", "60 min"], "p": 450}, {"n": ["مانيكير وباديكير", "Mani & pedi"], "d": ["٩٠ دقيقة", "90 min"], "p": 380}, {"n": ["جلسة بروتين", "Keratin treatment"], "d": ["٣ ساعات", "3 hours"], "p": 1600}],st={s:-1,d:-1,t:'',step:1};
+var T0=['10:00','11:00','12:00','13:30','15:00','16:30','18:00','19:30'];
+function ar(){return document.documentElement.dataset.l=='ar'}
+function num(n){n=String(n);return ar()?n.replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]}):n}
+function cu(){return ar()?'ج.م':'EGP'}
+function days(){var a=[],d=new Date();d.setHours(0,0,0,0);for(var i=0;a.length<7;i++){var x=new Date(d.getTime()+i*864e5);if(x.getDay()==5)continue;a.push(x)}return a}
+var DY=days();
+function wd(x,l){return x.toLocaleDateString(l=='ar'?'ar-EG':'en-GB',{weekday:'short'})}
+function mo(x,l){return x.toLocaleDateString(l=='ar'?'ar-EG':'en-GB',{day:'numeric',month:'long'})}
+function taken(di,ti){return (di*3+ti*5)%4==0}
+function render(){
+ document.querySelectorAll('.ps').forEach(function(e,i){e.className='ps'+(st.step==i+1?' on':'')});
+ document.querySelectorAll('#st div').forEach(function(e,i){e.className=i<Math.min(st.step,3)?'on':''});
+ document.getElementById('sv').innerHTML=S.map(function(s,i){return '<button class="sv'+(st.s==i?' on':'')+'" data-s="'+i+'" type="button"><b>'+T(s.n)+'</b><span class="d">'+T(s.d)+'</span><span class="p">'+num(s.p)+' '+cu()+'</span></button>'}).join('');
+ document.getElementById('dys').innerHTML=DY.map(function(x,i){return '<button class="dy'+(st.d==i?' on':'')+'" data-d="'+i+'" type="button"><small>'+T([wd(x,'ar'),wd(x,'en')])+'</small><b>'+num(x.getDate())+'</b></button>'}).join('');
+ document.getElementById('sls').innerHTML=st.d<0?'':T0.map(function(t,i){var x=taken(st.d,i);return '<button class="sl'+(st.t==t?' on':'')+(x?' x':'')+'" data-t="'+t+'" type="button">'+num(t)+'</button>'}).join('');
+ document.getElementById('n1').disabled=st.s<0;document.getElementById('n2').disabled=!st.t;
+ document.getElementById('n3').disabled=!(document.getElementById('nm').value.trim().length>1&&document.getElementById('ph').value.replace(/\D/g,'').length>=10);
+ var r='';if(st.s>-1){r+='<div class="ln"><span>'+T(['الخدمة','Service'])+'</span><b>'+T(S[st.s].n)+'</b></div><div class="ln"><span>'+T(['المدة','Duration'])+'</span><b>'+T(S[st.s].d)+'</b></div>'}
+ if(st.d>-1&&st.t){var x=DY[st.d];r+='<div class="ln"><span>'+T(['الموعد','When'])+'</span><b>'+T([wd(x,'ar')+' '+mo(x,'ar')+'، '+num(st.t),wd(x,'en')+' '+mo(x,'en')+', '+st.t])+'</b></div>'}
+ if(st.s>-1)r+='<div class="ln t"><span>'+T(['الإجمالي','Total'])+'</span><b>'+num(S[st.s].p)+' '+cu()+'</b></div>';
+ document.getElementById('sm').innerHTML=r||'<p class="sub">'+T(['اختاري خدمة عشان يظهر الملخص','Pick a service to see the summary'])+'</p>'}
+document.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;
+ if(t.dataset.s){st.s=+t.dataset.s}
+ if(t.dataset.d){st.d=+t.dataset.d;st.t=''}
+ if(t.dataset.t){st.t=t.dataset.t}
+ if(t.dataset.b){st.step=+t.dataset.b}
+ if(t.id=='n1')st.step=2;if(t.id=='n2')st.step=3;if(t.id=='n3')st.step=4;
+ if(t.id=='again'){st={s:-1,d:-1,t:'',step:1};document.getElementById('nm').value='';document.getElementById('ph').value=''}
+ render();if(t.id&&t.id[0]=='n'||t.dataset.b)window.scrollTo({top:document.querySelector('.steps').offsetTop-70,behavior:'smooth'})});
+['nm','ph'].forEach(function(i){document.getElementById(i).addEventListener('input',render)});
+document.addEventListener('langchange',render);render();
+</script>
+</body></html>
